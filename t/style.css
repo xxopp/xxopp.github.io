@@ -136,6 +136,34 @@ span.emby         { color: var(--rose); }
 span.good         { color: var(--accent); font-weight: 600; }
 span.danger       { color: var(--danger); }
 
+/* 重点提示：浅色底块 + 左侧重音 + 小标签 */
+p.warning {
+  display: flex;
+  align-items: baseline;
+  gap: .5em;
+  margin: .5rem 0 .875rem;
+  padding: 10px 14px;
+  border: 1px solid var(--warm-line);
+  border-left: 3px solid var(--warm);
+  border-radius: var(--radius-s);
+  background: var(--warm-soft);
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.6;
+  text-wrap: balance;
+}
+p.warning::before {
+  content: "重点";
+  flex: none;
+  padding: 0 .45em;
+  border-radius: var(--radius-s);
+  background: var(--warm);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
 img.shot {
   display: block;
   max-width: 100%;
